@@ -5,12 +5,16 @@ A script to organize files on your Linux system, providing efficiency and simpli
 The script moves files with the following formats: `txt`, `xlsx`, `docx`, `pptx`, `pdf`.
 
 
-Files   Folders
+Files       Folders
 
 txt --> texts
+
 xlsx --> spreadsheets
+
 docx --> docs
+
 pptx --> apresentations
+
 pdf --> pdfs
 
 
