@@ -2,7 +2,16 @@
 
 A script to organize files on your Linux system, providing efficiency and simplicity for those who want to increase organization. 
 
-The script moves files with the following formats: `txt`, `xlsx`, `docx`, `pptx`.
+The script moves files with the following formats: `txt`, `xlsx`, `docx`, `pptx`, `pdf`.
+
+
+Files   Folders
+
+txt --> texts
+xlsx --> spreadsheets
+docx --> docs
+pptx --> apresentations
+pdf --> pdfs
 
 
 ```bash
@@ -30,9 +39,9 @@ The script moves files with the following formats: `txt`, `xlsx`, `docx`, `pptx`
 
     Usage Format: bash $0 [options]
 
-    Default Input: /home/user/*/<files>
+    Default Input: /home/<user>/*/<files>
 
-    Default Output: /home/user/Documents/<folders>
+    Default Output: /home/<user>/Documents/<folders>
 
 ```
     Options:
@@ -79,6 +88,7 @@ The script moves files with the following formats: `txt`, `xlsx`, `docx`, `pptx`
 
 This is a prototype created for learning bash. 
 It is designed to be easy to maintain and understand.
+
 Don't use "/" in the `-o` flag, only in the `-d` flag.
 
 
