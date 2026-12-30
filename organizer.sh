@@ -54,12 +54,12 @@ mkdir -p $FOLDER/pdfs
 mkdir -p $FOLDER/texts
 mkdir -p $FOLDER/docs
 mkdir -p $FOLDER/spreadsheets
-mkdir -p $FOLDER/apresentations
+mkdir -p $FOLDER/presentations
 
 # Move all files to the correct folder
 mv $DEFAULT*.txt $FOLDER/texts 
 mv $DEFAULT*.pdf $FOLDER/pdfs 
 mv $DEFAULT*.docx $FOLDER/docs 
 mv $DEFAULT*.xlsx $FOLDER/spreadsheets 
-mv $DEFAULT*.pptx $FOLDER/apresentations
+mv $DEFAULT*.pptx $FOLDER/presentations
 
