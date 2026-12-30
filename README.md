@@ -13,7 +13,7 @@ xlsx --> spreadsheets
 
 docx --> docs
 
-pptx --> apresentations
+pptx --> presentations
 
 pdf --> pdfs
 
